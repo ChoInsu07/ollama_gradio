@@ -185,6 +185,8 @@ demo.launch(server_name="0.0.0.0", server_port=8000)
 | 추론 속도 | 약 25~35 tok/s (Apple Silicon Metal) |
 | 메모리 사용량 | 약 4GB |
 
+<img width="1495" height="636" alt="Screenshot 2026-05-27 at 11 23 28 AM" src="https://github.com/user-attachments/assets/06647085-7af9-4500-bc3f-36afb89c8000" />
+
 ---
 
 ## 트러블슈팅
