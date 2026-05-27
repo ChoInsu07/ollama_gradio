@@ -194,8 +194,6 @@ demo.launch(server_name="0.0.0.0", server_port=8000)
 | 문제 | 원인 | 해결 |
 |-----|------|------|
 | 첫 응답만 오고 두 번째 응답이 공백 | Gradio 6.x Chatbot이 content를 `[{"text":"...","type":"text"}]` 형식으로 저장 | `extract_text()`로 문자열 변환 |
-| Port 8000 충돌 | 이전 프로세스가 포트 점유 | `kill $(lsof -ti:8000)` |
-| ModuleNotFoundError | 잘못된 Python 인터프리터 사용 | `/Library/Frameworks/Python.framework/Versions/3.13/bin/python3` 사용 |
 | Gradio 6.x API 오류 | `css`, `theme` 파라미터가 `Blocks()` → `launch()`로 이동 | Gradio 6.0 변경사항 반영 |
 
 ---
